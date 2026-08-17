@@ -1,0 +1,41 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Logs
+zenith_logs/
+*.log
+
+# Payload files (optional - remove if you want to share examples)
+shell_*.php
+shell_*.phtml
+shell_*.py
+shell_*.sh
+shell_*.ps1
+shell_*.jsp
+shell_*.aspx
+payload.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive
+*.key
+*.crt
+*.pem
+EOF
