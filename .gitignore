@@ -38,4 +38,5 @@ Thumbs.db
 *.key
 *.crt
 *.pem
-EOF
+EOFsshgithub
+sshgithub.pub
